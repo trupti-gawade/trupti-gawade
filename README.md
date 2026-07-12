@@ -84,7 +84,7 @@ Passionate about designing reliable cloud infrastructure, automating deployments
 
 ### 🔹 NavigateU
 
-AI-powered Accessible Navigation System
+AI-powered Accessible Navigation System For Disabled Bodies 
 
 React • Firebase • NLP • Leaflet
 
@@ -123,8 +123,6 @@ Docker • Jenkins • Terraform • Kubernetes
 # 📜 Certifications
 
 ✔ Master in Cloud Computing with Professional AI
-
-✔ CCNA *(In Progress)*
 
 ---
 
